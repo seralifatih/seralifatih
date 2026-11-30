@@ -9,6 +9,7 @@
 ## 📱 Apps & Games
 
 * [**Judge Me: Daily Dilemmas**](https://apps.apple.com/us/app/judge-me-daily-dilemmas/id6824040564) — Everyday drama as a daily dilemma game. Vote, guess how the crowd voted, and get AI verdicts on your own stories. Flutter + Supabase + RevenueCat.
+* [**Moonmark**](https://apps.apple.com/us/app/moonmark-ai-boyfriend-story/id6834405390) — AI companion app with three distinct characters to chat with. iOS.
 * [**OurGarage**](https://apps.apple.com/us/app/ourgarage-car-maintenance-log/id6801807059) — Car maintenance reminders with family sharing. iOS.
 * [**Pixel Raid**](https://play.google.com/store/apps/details?id=dev.noktastudio.pixelraid) — Retro arcade game. Android.
 * [**OneRule**](https://github.com/seralifatih/OneRule) — Offline password manager for Android. Open source, Flutter.
